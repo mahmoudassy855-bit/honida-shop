@@ -56,9 +56,13 @@ Admin login protection and roles
 Automated tests
 Author
 Mahmoud Abdelshafy. GitHub: @mahmoudassy855-bit
-<img width="1280" height="1500" alt="4936387165667658999_119" src="https://github.com/user-attachments/assets/e4ab89e4-6577-45f9-acc2-7e9da788fe12" />
-<img width="1100" height="620" alt="4938638965481344251_121" src="https://github.com/user-attachments/assets/2b00b2f4-f59b-4b0d-bb23-1a84f2c5d27f" />
-<img width="1920" height="1020" alt="Screenshot 2026-12-05 164213" src="https://github.com/user-attachments/assets/fee37d8b-3e9d-4901-a25b-fa9de2101c29" />
-<img width="1200" height="1000" alt="4936387165667658997_121" src="https://github.com/user-attachments/assets/740f9df8-9c2b-45e4-9e90-508e0ef943f3" />
-<img width="390" height="1600" alt="4938638965481344249_119" src="https://github.com/user-attachments/assets/ccf76676-4b2d-47bc-b5aa-5a4f2e33f90a" />
-<img width="390" height="1500" alt="4938638965481344250_119" src="https://github.com/user-attachments/assets/73a462a6-e222-4c0f-9c23-4bcbb35c3115" />
+<img width="1280" height="1500" alt="4936387165667658999_119" src="https://github.com/user-attachments/assets/5db81d7b-7a6f-4603-8bac-5fbbc11a75bf" />
+<img width="1100" height="620" alt="4938638965481344251_121" src="https://github.com/user-attachments/assets/a09a40b8-6267-4569-87f5-b4d3f0c525ef" />
+<img width="1920" height="917" alt="Screenshot 2026-12-05 170600" src="https://github.com/user-attachments/assets/7658464c-8658-45e2-81a3-0b9950798b9f" />
+<img width="1920" height="908" alt="Screenshot 2026-12-05 170544" src="https://github.com/user-attachments/assets/597ce889-6c87-429e-9641-f4d276c4d36c" />
+<img width="1920" height="907" alt="Screenshot 2026-12-05 164213" src="https://github.com/user-attachments/assets/4e76c38d-f9f5-4bb8-a34a-d4e71b52c395" />
+<img width="1200" height="1000" alt="4936387165667658997_121" src="https://github.com/user-attachments/assets/0937c4a7-bebb-4324-bdb2-d19eb111a21e" />
+<img width="390" height="1600" alt="4938638965481344249_119" src="https://github.com/user-attachments/assets/d21dc12e-9b8a-46e8-84dd-9a0eac66910d" />
+<img width="390" height="1500" alt="4938638965481344250_119" src="https://github.com/user-attachments/assets/fd5ef906-7d38-4da7-a810-f32123f7a1dc" />
+
+
