@@ -1,31 +1,40 @@
-Honida Shop
-A storefront for handmade products, built with Laravel and Blade. It has a product listing, a shopping cart, an admin dashboard, and light and dark mode.
-This is a training and portfolio project. It is not launched, has no real customers, and has no real orders.
-Features
-Storefront
-Product listing page
-Shopping cart: add items, change quantities, remove items
-Light and dark mode
-Admin dashboard
-Manage products (add, edit, delete)
-Dashboard view for store management
-Tech stack
-PHP and Laravel (MVC, routing, Eloquent ORM, migrations)
-Blade templates
-MySQL (or SQLite) for the database
-HTML, CSS and JavaScript on the front end
-Composer and npm for dependencies
-Screenshots
-Home / product list
-Cart
-Product list
-Cart
-Admin dashboard
-Dark mode
-Admin dashboard
-Dark mode
-Run locally
-Requirements: PHP 8.1+, Composer, Node.js and npm, and MySQL or SQLite.
+# Honida Shop
+
+A storefront and order-management app for a handmade embroidery business, built with Laravel and Blade. Customers browse products, add them to a cart, and send an order with their details. The owner manages orders and products from an admin dashboard.
+
+This is a training and portfolio project. It runs locally, has no real customers, and the orders in the screenshots are demo data.
+
+## Features
+
+**Storefront**
+- Product listing with categories (baby sets, wedding-book napkin sets, kids' outfits)
+- Product cards with price and add-to-cart
+- Cart drawer with quantities and a running total
+- Order form: name, phone, governorate/address, occasion date, notes, and an optional upload of a design image
+- Light and dark mode
+- Responsive layout for mobile
+- WhatsApp contact button
+
+**Admin dashboard**
+- Stats: new orders, today's orders, total orders, and completed revenue
+- Orders list with customer details, items, totals and the uploaded design image
+- Order status: new, done, cancelled, with filter tabs
+- Products management
+- Toggle for a sound notification on new orders
+
+## Tech stack
+
+- PHP and Laravel (MVC, routing, Eloquent ORM, migrations, validation)
+- Blade templates
+- MySQL
+- Vite for asset bundling
+- HTML, CSS and JavaScript
+
+## Run locally
+
+Requirements: PHP 8.1+, Composer, Node.js and npm, and MySQL.
+
+```bash
 git clone https://github.com/mahmoudassy855-bit/honida-shop.git
 cd honida-shop
 
@@ -34,28 +43,44 @@ npm install
 
 cp .env.example .env
 php artisan key:generate
-Set your database details in .env, then run:
+```
+
+Set your database details in `.env`, then:
+
+```bash
 php artisan migrate
 npm run build
 php artisan serve
-Open http://127.0.0.1:8000 in your browser.
-What I built
+```
+
+Open http://127.0.0.1:8000
+
+## What I built
+
 I built this project myself to practice backend development with Laravel. My work covers:
-Designing the database tables and writing the migrations
-Models, controllers and routes for products and the cart
-The cart logic
-The admin area for managing products
-The Blade views and the light and dark mode styling
-What I learned
-How a Laravel request moves from route to controller to view
-Modeling data with Eloquent and migrations
-Building CRUD features and keeping admin pages separate from the public store
-Next steps
-Checkout and order storage
-Admin login protection and roles
-Automated tests
-Author
-Mahmoud Abdelshafy. GitHub: @mahmoudassy855-bit
+
+- The database tables and migrations for products, categories and orders
+- Models, controllers and routes for the storefront and the cart
+- The order flow, including validation of the customer details and the optional image upload
+- The admin area: order list, status changes, stats and product management
+- The Blade views, the light and dark themes, and the responsive layout
+
+## What I learned
+
+- How a request moves from route to controller to view in Laravel
+- Modeling related data with Eloquent and migrations
+- Handling file uploads and form validation
+- Keeping admin screens separate from the public store
+
+## Next steps
+
+- Admin login and roles
+- Online payment
+- Automated tests
+
+## Author
+
+Mahmoud Abdelshafy — GitHub: [@mahmoudassy855-bit](https://github.com/mahmoudassy855-bit)
 <img width="1280" height="1500" alt="4936387165667658999_119" src="https://github.com/user-attachments/assets/5db81d7b-7a6f-4603-8bac-5fbbc11a75bf" />
 <img width="1100" height="620" alt="4938638965481344251_121" src="https://github.com/user-attachments/assets/a09a40b8-6267-4569-87f5-b4d3f0c525ef" />
 <img width="1920" height="917" alt="Screenshot 2026-12-05 170600" src="https://github.com/user-attachments/assets/7658464c-8658-45e2-81a3-0b9950798b9f" />
